@@ -12,7 +12,7 @@ Tectonic plates aren't constant flow of rocks, they are made up of features crea
 
 ## Actions
 These are the processes that will change tectonic plates over time
-* Tectonic Drift
+* Continenal Drift
 * Rifting
 * Subduction
 * Fusing
