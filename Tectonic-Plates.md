@@ -10,4 +10,9 @@ Tectonic plates aren't constant flow of rocks, they are made up of features crea
 * Igneous Provence
 * Extended crust
 
-
+## Actions
+These are the processes that will change tectonic plates over time
+* Tectonic Drift
+* Rifting
+* Subduction
+* Fusing
