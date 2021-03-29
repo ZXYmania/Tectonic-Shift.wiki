@@ -1,0 +1,13 @@
+# Tectonic plates
+Tectonic Plates are a tessellating group of lithospheres that make up the shell of a planet.
+
+## Component Parts
+Tectonic plates aren't constant flow of rocks, they are made up of features created by various physical processes.
+* [Shield](https://github.com/ZXYmania/Tectonic-Shift/wiki/Shield)
+* Orogen
+* Platform
+* Basin
+* Igneous Provence
+* Extended crust
+
+
