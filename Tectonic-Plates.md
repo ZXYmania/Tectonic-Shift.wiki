@@ -7,7 +7,7 @@ Tectonic plates aren't constant flow of rocks, they are made up of features crea
 * [Orogen](https://github.com/ZXYmania/Tectonic-Shift/wiki/Orogen)
 * Platform
 * Basin
-* Igneous Provence
+* [Igneous Provence](https://github.com/ZXYmania/Tectonic-Shift/wiki/Igneous-Province)
 * Extended crust
 
 ## Actions
