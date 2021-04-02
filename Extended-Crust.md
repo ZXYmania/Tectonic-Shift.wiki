@@ -1,0 +1,1 @@
+This is crust that has been stretched due to tectonic forces. Extended crust includes [Passive Margins](https://github.com/ZXYmania/Tectonic-Shift/wiki/Passive-Margins) or any continental crust that has been created due to gaps in the Craton.
