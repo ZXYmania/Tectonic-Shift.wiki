@@ -14,7 +14,7 @@ Tectonic plates aren't constant flow of rocks, they are made up of features crea
 These are the processes that will change tectonic plates over time
 * Continenal Drift
 * Rifting
-* Subduction
+* [Subduction](https://github.com/ZXYmania/Tectonic-Shift/wiki/Tectonic-Plates/_edit)
 * Fusing
 
 
