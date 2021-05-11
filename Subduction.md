@@ -1,8 +1,9 @@
 This is when a heavier plate collides with a lighter plate and is then pushed downwards into the mantle.
+When a plate subducts and it is being consumed it can be split into multiple plates (as the core disappears it can leave behind remnants that are no longer connected)
 # Types
 ##  Orogeny
 
-# Volcanic Arcs
+## Volcanic Arcs
 When a plate subducts under another plate, you will see a line of volcanism parallel with the plate boundary on the lighter plates side. You can consider it as if the subducting plate pushes the lava through onto the other plate where it pools up into volcanoes. This can form when oceanic plates subduct under both continental plates and oceanic plates.
 
 ## Back Arc Basin
