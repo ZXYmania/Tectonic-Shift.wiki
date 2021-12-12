@@ -1,0 +1,19 @@
+# 2022
+##  January
+### Edit edges on an existing plate
+* Give a list of tiles to a continent and update the shape of the continent
+* Drag a point on the continent to generate a list of tiles
+* Enter a mode where you can redraw the shape of a continent
+## Stretch Goals
+### Decentralise edges
+* Find a new method for determining inside based on just the points of the outside
+* Determine the shape of plate when the edges are not in the correct order
+* Find a good way to implement movement directions for edges (maybe just use cratons)
+## February
+### Move a continent
+* Give a continent a movement direction and press a button to move it
+* Allow different edges or cratons to have directions seperate from the continent
+## Stretch Goals
+### Undo button
+* Create an action class with a previous and a current state
+* Allow the user to return to a previous state by clicking a button
