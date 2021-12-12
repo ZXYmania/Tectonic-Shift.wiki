@@ -5,6 +5,7 @@
 * Drag a point on the continent to generate a list of tiles
 * Enter a mode where you can redraw the shape of a continent
 ## Stretch Goals
+### Fix Undo edge and finish edge simultaneously
 ### Decentralise edges
 * Find a new method for determining inside based on just the points of the outside
 * Determine the shape of plate when the edges are not in the correct order
