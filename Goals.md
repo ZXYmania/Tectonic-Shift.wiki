@@ -11,6 +11,7 @@
 * Determine the shape of plate when the edges are not in the correct order
 * Find a good way to implement movement directions for edges (maybe just use cratons)
 Note: Keep drawing the same, have edges be stored as hashsets in the code. Store corners as seperate properties, corners overlap. Use corners as maximal bounds for quick maths on whether it intersects with a coord. After the edges that intersect the coord are determined, do hashset math not intersect to find all the horizontal edges that need special logic applied.
+To find all corners have an aggregate hashset, next edge intersect with aggregate get results add edge to aggregate hashset
 
 ## February
 ### Move a continent
