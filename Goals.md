@@ -10,7 +10,8 @@
 * Find a new method for determining inside based on just the points of the outside
 * Determine the shape of plate when the edges are not in the correct order
 * Find a good way to implement movement directions for edges (maybe just use cratons)
-Note: Keep drawing the same, have edges be stored as hashsets in the code. Store corners as seperate properties, corners overlap. Use corners to determine intersections with the lines.
+Note: Keep drawing the same, have edges be stored as hashsets in the code. Store corners as seperate properties, corners overlap. Use corners as maximal bounds for quick maths on whether it intersects with a coord. After the edges that intersect the coord are determined, do hashset math not intersect to find all the horizontal edges that need special logic applied.
+
 ## February
 ### Move a continent
 * Give a continent a movement direction and press a button to move it
