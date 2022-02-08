@@ -14,6 +14,8 @@ Note: Keep drawing the same, have edges be stored as hashsets in the code. Store
 To find all corners have an aggregate hashset, next edge intersect with aggregate get results add edge to aggregate hashset
 
 A corner is illegal if by polling the middle and the two edges I can't find the outside (using perpindicular to the direction)
+
+To try: Test if finding all adjacent positions is expensive, don't store corners store adjacent edges. Get all adjacent tiles and try to make edges from them.
 ## February
 ### Move a continent
 * Give a continent a movement direction and press a button to move it
