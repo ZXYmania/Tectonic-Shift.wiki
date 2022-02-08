@@ -10,6 +10,7 @@
 * Find a new method for determining inside based on just the points of the outside
 * Determine the shape of plate when the edges are not in the correct order
 * Find a good way to implement movement directions for edges (maybe just use cratons)
+Note: Keep drawing the same, have edges be stored as hashsets in the code. Store corners as seperate properties, corners overlap. Use corners to determine intersections with the lines.
 ## February
 ### Move a continent
 * Give a continent a movement direction and press a button to move it
