@@ -24,3 +24,4 @@ To try: Test if finding all adjacent positions is expensive, don't store corners
 ### Undo button
 * Create an action class with a previous and a current state
 * Allow the user to return to a previous state by clicking a button
+Notes: When a menu is selected have it add an action to change states (for buttons), to enter text writing mode (if text box is selected) or to do nothing (to stop items behind the menu from being activated) which will be processed as per usual.
